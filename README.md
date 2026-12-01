@@ -33,7 +33,7 @@ Want to add something to this list? Create a pull request, raise a github issue 
 ## Neuropixels papers and manuals
 
 * [Neuropixels 1.0](https://www.nature.com/articles/nature24636/), [manual](https://www.neuropixels.org/_files/ugd/832f20_ba7f3e9e639b49809458cf64d76abdcc.pdf)
-* [Neuropixels 2.0](https://www.science.org/doi/10.1126/science.abf4588), [manual](https://github.com/Julie-Fabre/awesome-neuropixels/blob/master/Neuropixels%202.0%20User%20Manual%20V1.0.pdf) ⭐ 154 | 🐛 0 | 📅 2026-11-30
+* [Neuropixels 2.0](https://www.science.org/doi/10.1126/science.abf4588), [manual](https://github.com/Julie-Fabre/awesome-neuropixels/blob/master/Neuropixels%202.0%20User%20Manual%20V1.0.pdf) ⭐ 154 | 🐛 0 | 📅 2026-12-01
 * [Neuropixels ultra](https://www.biorxiv.org/content/10.1101/2023.08.23.554527v2)
 * [Neuropixels for NHP](https://www.biorxiv.org/content/10.1101/2023.02.01.526664v3)
 * [Neuropixels for humans](https://www.nature.com/articles/s41596-023-00871-2)
@@ -87,7 +87,7 @@ Non recoverable implants:
 
 ## Data acquisition
 
-* [Some tips to reduce noise](https://github.com/Julie-Fabre/awesome-neuropixels/blob/main/Some_tips_to_reduce_noise.md) ⭐ 154 | 🐛 0 | 📅 2026-11-30
+* [Some tips to reduce noise](https://github.com/Julie-Fabre/awesome-neuropixels/blob/main/Some_tips_to_reduce_noise.md) ⭐ 154 | 🐛 0 | 📅 2026-12-01
 * [Synchronizing data streams](https://open-ephys.github.io/gui-docs/Tutorials/Data-Synchronization.html), optional Arduino code for applying external sync pulses [here](https://github.com/cortex-lab/neuropixels/wiki/Synchronization) ⭐ 98 | 🐛 46 | 🌐 MATLAB | 📅 2026-10-22.
 * [SpikeGLX](https://billkarsh.github.io/SpikeGLX/)
 * [Open Ephys GUI](https://open-ephys.org/gui)
@@ -115,27 +115,27 @@ Non recoverable implants:
   * <img src="./images/binary-file.svg" width="3%"> [CatGT](https://github.com/billkarsh/CatGT) ⭐ 17 | 🐛 0 | 🌐 C++ | 📅 2026-11-25
 * Data compression/decompression:
   * <img src="./images/matlab.svg" width="3%"> [decompression](https://github.com/Julie-Fabre/bombcell/blob/master/decompressData/bc_extractCbinData.m) ⭐ 263 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2026-10-19
-  * <img src="./images/python.svg" width="3%"> [compression/decompression](https://github.com/int-brain-lab/mtscomp) ⭐ 49 | 🐛 7 | 🌐 Python | 📅 2026-11-12
+  * <img src="./images/python.svg" width="3%"> [compression/decompression](https://github.com/int-brain-lab/mtscomp) ⭐ 49 | 🐛 6 | 🌐 Python | 📅 2026-11-30
 * Correcting motion artefacts:
   * DREDge: [paper](https://www.nature.com/articles/s41592-025-02614-5)
 
 ## Spike-sorting
 
-* <img src="./images/python.svg" width="3%"> [Kilosort 4](https://github.com/MouseLand/Kilosort) ⭐ 640 | 🐛 30 | 🌐 Python | 📅 2026-09-25, [paper](https://www.nature.com/articles/s41592-024-02232-7)
-* <img src="./images/matlab.svg" width="3%"> [Kilosort 1/2/2.5/3 (archived)](https://github.com/MouseLand/Kilosort/releases) ⭐ 640 | 🐛 30 | 🌐 Python | 📅 2026-09-25, [Kilosort 1 paper](https://www.biorxiv.org/content/10.1101/061481v1)
-* Potential errors (spikes missing in chunks) with Kilosort versions before 09 April 2024, [github thread](https://github.com/MouseLand/Kilosort/issues/594) ⭐ 640 | 🐛 30 | 🌐 Python | 📅 2026-09-25.
+* <img src="./images/python.svg" width="3%"> [Kilosort 4](https://github.com/MouseLand/Kilosort) ⭐ 640 | 🐛 31 | 🌐 Python | 📅 2026-09-25, [paper](https://www.nature.com/articles/s41592-024-02232-7)
+* <img src="./images/matlab.svg" width="3%"> [Kilosort 1/2/2.5/3 (archived)](https://github.com/MouseLand/Kilosort/releases) ⭐ 640 | 🐛 31 | 🌐 Python | 📅 2026-09-25, [Kilosort 1 paper](https://www.biorxiv.org/content/10.1101/061481v1)
+* Potential errors (spikes missing in chunks) with Kilosort versions before 09 April 2024, [github thread](https://github.com/MouseLand/Kilosort/issues/594) ⭐ 640 | 🐛 31 | 🌐 Python | 📅 2026-09-25.
 * <img src="./images/python.svg" width="3%"> [SpikeAgent](https://github.com/SpikeAgent/SpikeAgent) ⭐ 19 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2026-10-04 (Spike sorting AI agent), [paper](https://doi.org/10.1101/2025.02.11.637754)
 * <img src="./images/python.svg" width="3%"> [Python port of Kilosort 2.5](https://github.com/int-brain-lab/pykilosort) ⭐ 15 | 🐛 10 | 🌐 Python | 📅 2026-06-23 , [white paper](https://figshare.com/articles/online_resource/Spike_sorting_pipeline_for_the_International_Brain_Laboratory/19705522/3)
 
 ## Quality control
 
-* <img src="./images/terminal.svg" width="5%"> Manual curation GUI: [Phy](https://github.com/cortex-lab/phy) ⭐ 438 | 🐛 87 | 🌐 Python | 📅 2026-11-26, [docs](https://phy.readthedocs.io/en/latest/). Example workflow [here](https://github.com/Julie-Fabre/bombcell/blob/main/docs/manualCurationPhyWorkflow.md) ⭐ 263 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2026-10-19, Video demo [here](https://www.youtube.com/watch?v=czdwIr-v5Yc\&list=PLfhWmWntvjl64ti_a-MzHlwqwEU0ZlALb\&index=11\&ab_channel=MatteoCarandini).
+* <img src="./images/terminal.svg" width="5%"> Manual curation GUI: [Phy](https://github.com/cortex-lab/phy) ⭐ 438 | 🐛 78 | 🌐 Python | 📅 2026-12-01, [docs](https://phy.readthedocs.io/en/latest/). Example workflow [here](https://github.com/Julie-Fabre/bombcell/blob/main/docs/manualCurationPhyWorkflow.md) ⭐ 263 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2026-10-19, Video demo [here](https://www.youtube.com/watch?v=czdwIr-v5Yc\&list=PLfhWmWntvjl64ti_a-MzHlwqwEU0ZlALb\&index=11\&ab_channel=MatteoCarandini).
 * <img src="./images/matlab.svg" width="3%"> / <img src="./images/python.svg" width="3%"> [Bombcell: automated quality control and metrics](https://github.com/Julie-Fabre/bombcell) ⭐ 263 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2026-10-19, [wiki](https://github.com/Julie-Fabre/bombcell/wiki) ⭐ 263 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2026-10-19, [talk](https://www.youtube.com/watch?v=8Gauba3KzvM\&list=PLfhWmWntvjl7kljKozClpjS29DoY8V5pB\&index=12) at the annual Neuropixels course about quality control.
 * [SpikeAgent](https://github.com/LiuLab-Bioelectronics-Harvard/SpikeAgent) ⭐ 62 | 🐛 2 | 🌐 Python | 📅 2025-12-05 (Spike sorting AI agent), [paper](https://doi.org/10.1101/2025.02.11.637754)
 * <img src="./images/matlab.svg" width="3%"> / <img src="./images/python.svg" width="3%"> [IBL quality metrics](https://github.com/SteinmetzLab/qualityMetrics) ⭐ 4 | 🐛 2 | 🌐 Python | 📅 2026-11-16
 * Merging neurons:
-  * <img src="./images/matlab.svg" width="3%"> / <img src="./images/python.svg" width="3%"> [UnitMatch](https://github.com/EnnyvanBeest/UnitMatch) ⭐ 83 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-11-25, paper [here](https://www.nature.com/articles/s41592-024-02440-1)
-  * <img src="./images/python.svg" width="3%"> [SLAy](https://github.com/saikoukunt/SLAy) ⭐ 17 | 🐛 6 | 🌐 Python | 📅 2026-09-14, paper [here](https://www.biorxiv.org/content/10.1101/2025.06.20.660590v1)
+  * <img src="./images/matlab.svg" width="3%"> / <img src="./images/python.svg" width="3%"> [UnitMatch](https://github.com/EnnyvanBeest/UnitMatch) ⭐ 83 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-12-01, paper [here](https://www.nature.com/articles/s41592-024-02440-1)
+  * <img src="./images/python.svg" width="3%"> [SLAy](https://github.com/saikoukunt/SLAy) ⭐ 17 | 🐛 4 | 🌐 Python | 📅 2026-11-30, paper [here](https://www.biorxiv.org/content/10.1101/2025.06.20.660590v1)
 
 ## Classifying cell types
 
@@ -147,7 +147,7 @@ Non recoverable implants:
 
 ## Tracking cells over days
 
-* <img src="./images/matlab.svg" width="3%"> / <img src="./images/python.svg" width="3%"> [UnitMatch](https://github.com/EnnyvanBeest/UnitMatch) ⭐ 83 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-11-25, paper [here](https://www.nature.com/articles/s41592-024-02440-1)
+* <img src="./images/matlab.svg" width="3%"> / <img src="./images/python.svg" width="3%"> [UnitMatch](https://github.com/EnnyvanBeest/UnitMatch) ⭐ 83 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-12-01, paper [here](https://www.nature.com/articles/s41592-024-02440-1)
 * <img src="./images/python.svg" width="3%"> [AutoSort](https://github.com/LiuLab-Bioelectronics-Harvard/AutoSort) ⭐ 12 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-09-10, [paper](https://doi.org/10.1101/2024.10.14.618046)
 * <img src="./images/matlab.svg" width="3%"> [Neuron\_Tracking](https://github.com/AugustineY07/Neuron_Tracking) ⭐ 10 | 🐛 4 | 🌐 MATLAB | 📅 2024-10-18, paper [here](https://www.biorxiv.org/content/10.1101/2023.08.03.551724v2.full.pdf)
 
@@ -160,12 +160,13 @@ Non recoverable implants:
 ## Trajectory planning
 
 * 3D trajectory planning tools (
-  ⚠️ Note that the 3D tools below use a (scaled) version of the Allen Atlas, and they disagree with other standard atlases like Franklin & Paxinos. More information [here](https://github.com/Julie-Fabre/awesome_neuropixels/blob/main/AtlasScaling.md) ⚠️ )
-  * <img src="./images/matlab.svg" width="3%"> [Neuropixels Trajectory Explorer](https://github.com/petersaj/neuropixels_trajectory_explorer) ⭐ 83 | 🐛 1 | 🌐 MATLAB | 📅 2026-08-12
+  ⚠️ Note that the 3D tools below use a scaled and tilted version of the Allen CCF, which isn't a stereotaxic atlas. More information and recommended values [here](https://github.com/Julie-Fabre/awesome_neuropixels/blob/main/AtlasScaling.md) ⚠️ )
+  * <img src="./images/matlab.svg" width="3%"> [Neuropixels Trajectory Explorer](https://github.com/petersaj/neuropixels_trajectory_explorer) ⭐ 83 | 🐛 0 | 🌐 MATLAB | 📅 2026-12-01
   * <img src="./images/web.svg" width="3%"> [Pinpoint](https://github.com/VirtualBrainLab/Pinpoint) ⭐ 65 | 🐛 14 | 🌐 C# | 📅 2026-08-11
   * <img src="./images/python.svg" width="3%"> [HERBS](https://github.com/Whitlock-Group/HERBS) ⭐ 59 | 🐛 2 | 🌐 Python | 📅 2024-08-30
 
 * <img src="./images/map.svg" width="3%"> atlases:
+  * [Allen CCFv3 in stereotaxic coordinates (bregma origin, in-skull MRI scaling and tilt)](https://github.com/Julie-Fabre/allen-ccf-stereotaxic/tree/main/atlas) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-01 - [details](https://github.com/Julie-Fabre/allen-ccf-stereotaxic) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-12-01
   * [Allen Brain Atlases - includes adult mouse, developing mouse, mouse spinal cord, adult human, and developing human](https://atlas.brain-map.org/)
   * [Mouse (adult) Franklin & Paxinos, ed. 2](https://www.researchgate.net/profile/Eva_Troyano_Rodriguez/post/Could_someone_provide_me_with_the_mouse_brain_atlas_by_Paxinos_and_Franklin_please/attachment/59d62d7e79197b807798bc53/AS:350559606460416@1460591331585/download/The+mouse+brain+in+stereotaxic+coordinates.pdf)
   * [Mouse (adult) Allen + Franklin\&Paxinos unified Atlas - Chon et al.](https://www.nature.com/articles/s41467-019-13057-w)
@@ -173,11 +174,11 @@ Non recoverable implants:
 
 ## Histology
 
-* <img src="./images/python.svg" width="3%"> For 3D histology (cleared whole brains, brainsaw-ed brains)   and/or classical slice-by-slice histology (2D)  [DeepSlice](https://github.com/PolarBean/DeepSlice) ⭐ 136 | 🐛 9 | 🌐 Python | 📅 2026-11-13
+* <img src="./images/python.svg" width="3%"> For 3D histology (cleared whole brains, brainsaw-ed brains)   and/or classical slice-by-slice histology (2D)  [DeepSlice](https://github.com/PolarBean/DeepSlice) ⭐ 137 | 🐛 9 | 🌐 Python | 📅 2026-11-13
 * <img src="./images/matlab.svg" width="3%"> For classical slice-by-slice histology (2D) [AP histology](https://github.com/petersaj/AP_histology) ⭐ 81 | 🐛 3 | 🌐 MATLAB | 📅 2026-09-23
 * <img src="./images/python.svg" width="3%"> [HERBS](https://github.com/Whitlock-Group/HERBS) ⭐ 59 | 🐛 2 | 🌐 Python | 📅 2024-08-30
 * <img src="./images/python.svg" width="3%"> For 3D histology (cleared whole brains, brainsaw-ed brains) [Brainglobe](https://brainglobe.info/index.html)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
